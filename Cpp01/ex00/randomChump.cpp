@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/08 14:52:10 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/10/09 16:20:39 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/10/10 16:31:51 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void Zombie::announce()
 {
-	std::cout << "BraiiiiiiinnnzzzZ" << std::endl;
+	std::cout << "BraiiiiiiinnnzzzZ\n" << std::endl;
 }
 
 void randomChump(std::string name)
