@@ -1,4 +1,4 @@
-NAME = mangoloko
+NAME = this_is_brain
 OBJECTS = objects/main.o
 
 CC = c++
