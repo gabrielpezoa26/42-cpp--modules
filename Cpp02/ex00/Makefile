@@ -1,5 +1,5 @@
 NAME = a.out
-OBJECTS = objects/main.o
+OBJECTS = objects/main.o objects/Fixed.o
 CC = c++
 CFLAGS = -Wall -Wextra -Werror -std=c++98
 OBJ_DIR = objects
