@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/06 17:23:29 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/11/07 17:32:10 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/11/10 09:14:37 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,16 +24,6 @@ bool ClapTrap::isClapTrapDead()
 	return false;
 }
 
-std::string ClapTrap::getName() const
-{
-	return name;
-}
-
-void ClapTrap::setName(std::string given_name)
-{
-	name = given_name;
-}
-
 ClapTrap::ClapTrap()
 {
 	log("Default constructor called");
@@ -42,10 +32,10 @@ ClapTrap::ClapTrap()
 	attack_damage = 0;
 }
 
-ClapTrap::ClapTrap(std::string name)
+ClapTrap::ClapTrap(std::string given_name)
 {
 	log("Parameterized constructor called");
-	this->name = name;
+	name = given_name;
 	health_points = 10;
 	energy_points = 10;
 	attack_damage = 0;
@@ -62,7 +52,10 @@ ClapTrap& ClapTrap::operator=(const ClapTrap& other)
 	log("DEBUG: assignment operator");
 	if (this != &other)
 	{
-		this->name = other.getName();
+		this->name = other.name;
+		this->energy_points = other.energy_points;
+		this->health_points = other.health_points;
+		this->attack_damage = other.attack_damage;
 	}
 	return (*this);
 }
@@ -87,14 +80,14 @@ void ClapTrap::attack(const std::string& target)
 
 void ClapTrap::takeDamage(unsigned int amount)
 {
-	if (isClapTrapDead() || amount != 0)
+	if (isClapTrapDead() || amount == 0)
 	{
 		log("error on takeDamage!");
 		return ;
 	}
 	log("DEBUG: takeDamage() called");
 	std::cout << name << " has been damaged by " << amount << " points :((" << std::endl;
-	this->health_points -= amount;
+	health_points -= amount;
 }
 
 void ClapTrap::beRepaired(unsigned int amount)
@@ -105,7 +98,7 @@ void ClapTrap::beRepaired(unsigned int amount)
 		log("error on beRepaired!");
 		return ;
 	}
-	energy_points -= amount;
 	health_points += amount;
-	std::cout << name << " has repaired " << amount << " points :))" << std::endl;
+	energy_points--;
+	std::cout << name << " has repaired " << amount << " points of health :))" << std::endl;
 }

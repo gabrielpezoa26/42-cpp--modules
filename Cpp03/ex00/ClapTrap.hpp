@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/06 17:23:31 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/11/07 17:36:35 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/11/10 09:17:58 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,10 +18,11 @@
 class ClapTrap
 {
 	private:
-		std::string name;
-		unsigned int energy_points;
-		int health_points;
-		int attack_damage;
+		std::string	name;
+		unsigned int	energy_points;
+		unsigned int	health_points;
+		unsigned int	attack_damage;
+		bool isClapTrapDead();
 
 
 	public:
@@ -31,9 +32,6 @@ class ClapTrap
 		ClapTrap& operator=(const ClapTrap& other);
 		~ClapTrap();
 
-		bool isClapTrapDead();
-		std::string getName() const;
-		void setName(std::string newName);
 		void attack(const std::string& target);
 		void takeDamage(unsigned int amount);
 		void beRepaired(unsigned int amount);
