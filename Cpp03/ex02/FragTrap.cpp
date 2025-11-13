@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/12 16:17:52 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/11/12 16:26:45 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/11/12 23:21:43 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,10 +39,10 @@ FragTrap& FragTrap::operator=(const FragTrap& other)
 
 FragTrap::~FragTrap()
 {
-	log("ScavTrap-> Default destructor called");
+	log("FragTrap-> Default destructor called");
 }
 
 void FragTrap::highFivesGuys()
 {
-	log("DEBUG: dsadnsajdbsadjlsa");
+	std::cout << "FragTrap " << name << "says: High fiveeeeeeee" << std::endl;
 }
