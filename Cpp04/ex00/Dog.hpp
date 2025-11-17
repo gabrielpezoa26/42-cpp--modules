@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/16 12:54:53 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/11/16 14:16:59 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/11/16 18:09:31 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ class Dog : public Animal
 		Dog& operator=(const Dog& other);
 		~Dog();
 
-		void makeSound();
+		void makeSound()const;
 };
 
 
