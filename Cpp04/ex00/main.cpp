@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/16 12:33:38 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/11/17 23:46:28 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/11/25 18:36:42 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,30 +16,33 @@
 
 int main()
 {
+	log("---- CONSTRUCTORS ----");
 	const Animal* meta = new Animal();
 	const Animal* j = new Dog();
 	const Animal* i = new Cat();
 
 
-
+	log("---- PRINTING TYPES ----");
 	std::cout << j->getType() << " " << std::endl;
 	std::cout << i->getType() << " " << std::endl;
 
 
-
-	i->makeSound();
+	log("---- SOUNDS ----");
 	j->makeSound();
+	i->makeSound();
 	meta->makeSound();
 
-	const WrongAnimal* mangoloko = new WrongCat();
+
+	log("---- WRONG CAT ----");
+	const WrongAnimal* x = new WrongCat();
+	std::cout << x->getType() << " " << std::endl;
+	x->makeSound();
 
 
-	std::cout << mangoloko->getType() << " " << std::endl;
-	mangoloko->makeSound();
-
+	log("---- DESTRUCTORS ----");
 	delete meta;
 	delete j;
 	delete i;
-	delete mangoloko;
+	delete x;
 	return 0;
 }

@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/16 12:33:38 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/11/25 15:10:39 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/11/25 18:43:35 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ int main()
 	log("--- TEST 1: ABSTRACT CLASS CHECK ---");
 
 	// const Animal* meta = new Animal(); 
-	log("If the line above is commented out, this compiles.");
+	log("if the line above is commented out, the code compiles.");
 
 	log("\n--- TEST 2: POLYMORPHISM STILL WORKS ---");
 	const Animal* j = new Dog();
