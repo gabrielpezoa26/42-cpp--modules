@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/16 12:54:56 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/11/18 17:32:53 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/11/25 11:54:26 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@
 class Cat : public Animal
 {
 	private:
-		Brain* mango;
+		Brain* brain;
 
 
 	public:
