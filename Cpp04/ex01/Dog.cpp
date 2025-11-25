@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/16 12:55:00 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/11/16 18:09:49 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/11/20 02:03:09 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,7 @@ Dog::Dog()
 {
 	log("Dog-> Default constructor called");
 	type = "Dog";
+	new Brain();
 }
 
 Dog::Dog(const Dog& other) : Animal()
@@ -41,4 +42,5 @@ Dog::~Dog()
 void Dog::makeSound()const
 {
 	logColored("auauauauuauauauauua", GREEN);
+	delete mango;
 }
