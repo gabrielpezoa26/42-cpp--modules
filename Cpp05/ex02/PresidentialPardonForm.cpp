@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/14 21:59:11 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/14 23:43:50 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/12/16 17:35:47 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,10 +49,19 @@ PresidentialPardonForm::~PresidentialPardonForm()
 		printDebug("Presidential-> Default destructor called");
 }
 
+void  PresidentialPardonForm::execute(Bureaucrat const &executor) const
+{
+	if (getIsSigned() == false)
+		throw(FormNotSignedException());
+	if (executor.getGrade() > 5)
+		throw(GradeTooLowException());
+	pardon(getTarget());
+	std::cout << executor << " executed " << getName() << std::endl;
+}
 
 
 /* ----- methods ----- */
-void PresidentialPardonForm::pardon(const std::string &form_target)
+void PresidentialPardonForm::pardon(std::string form_target) const
 {
 	if (DEBUG_MODE)
 	{
