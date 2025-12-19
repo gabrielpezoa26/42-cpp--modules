@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/14 17:23:06 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/18 17:07:49 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/12/18 21:50:55 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,29 +17,27 @@
 
 /*
 	testar:
-		-> criação de burocratas
-		-> incremento/decremento dos kra
+		-> criação de burocratas             ok
+		-> incremento/decremento dos kra        ok
 
-		-> criação de forms
-		-> tentar instanciar AForm
-		-> assinar forms
+		-> criação de forms                    ok
+		-> tentar instanciar AForm     
+		-> assinar forms                    ok
 
 
 		-> exec de forms:
-			-> pardon()
-			-> createTrees()
-			-> robotomy()
-
+			-> pardon()        ok
+			-> createTrees()         ok
+			-> robotomy()       ok
 */
 
 static void testValidBureaucrat();
 static void testInvalidBureaucrat();
 static void testInvalidGradeChange();
 // static void testAFormInstantiation();
-
 static void testShrubbery();
-// static void testRobotomy();
-// static void testPresidentialPardon();
+static void testRobotomy();
+static void testPresidentialPardon();
 
 int main()
 {
@@ -55,7 +53,9 @@ int main()
 	}
 	logColor("\n------- Now testing ex02 specific methods -------", YELLOW);
 	testShrubbery();
-
+	testRobotomy();
+	testPresidentialPardon();
+	
 	return (0);
 }
 
@@ -112,8 +112,6 @@ static void testInvalidGradeChange()
 	{
 		std::cerr << e.what() << '\n';
 	}
-
-
 
 	log(" \nnow decrementing grade...");
 	try
@@ -174,23 +172,87 @@ static void testShrubbery()
 	{
 		std::cerr << e.what() << '\n';
 	}
-	
-	
-
 }
 
+static void testRobotomy()
+{
+	RobotomyRequestForm a("bob");
+	RobotomyRequestForm x("walter");
+	Bureaucrat b("high_grade_bureaucrat", 1);
+	Bureaucrat c ("low_grade_bureaucrat", 150);
+
+	logColor("testing sign and executing Robotomy form", BLUE);
+	try
+	{
+		b.signForm(b, a);
+		b.executeForm(a);
+	}
+	catch(const std::exception& e)
+	{
+		std::cerr << e.what() << '\n';
+	}
 
 
+	logColor("\nnow attempting to sign it with a low grade bureaucrat", RED);
+	try
+	{
+		c.signForm(c, x);
+	}
+	catch(const std::exception& e)
+	{
+		std::cerr << e.what() << '\n';
+	}
 
 
+	logColor("\n now trying to execute a not signed form", RED);
+	try
+	{
+		b.executeForm(x);
+	}
+	catch(const std::exception& e)
+	{
+		std::cerr << e.what() << '\n';
+	}
+}
 
-// static void testRobotomy()
-// {
+static void testPresidentialPardon()
+{
+	PresidentialPardonForm a("Joe");
+	PresidentialPardonForm x("walter");
+	Bureaucrat b("high_grade_bureaucrat", 1);
+	Bureaucrat c ("low_grade_bureaucrat", 150);
 
-// }
+	logColor("testing sign and executing Presidiential Pardon form", BLUE);
+	try
+	{
+		b.signForm(b, a);
+		b.executeForm(a);
+	}
+	catch(const std::exception& e)
+	{
+		std::cerr << e.what() << '\n';
+	}
 
-// static void testPresidentialPardon()
-// {
 
-// }
+	logColor("\nnow attempting to sign it with a low grade bureaucrat", RED);
+	try
+	{
+		c.signForm(c, x);
+	}
+	catch(const std::exception& e)
+	{
+		std::cerr << e.what() << '\n';
+	}
 
+
+	logColor("\n now trying to execute a not signed form", RED);
+	try
+	{
+		b.executeForm(x);
+	}
+	catch(const std::exception& e)
+	{
+		std::cerr << e.what() << '\n';
+	}
+
+}
