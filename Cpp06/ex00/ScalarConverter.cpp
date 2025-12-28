@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/19 20:06:31 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/25 23:59:20 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/12/28 08:47:15 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -300,7 +300,7 @@ void ScalarConverter::handleDouble(std::string to_convert)
 	if (value < std::numeric_limits<char>::min() || value > std::numeric_limits<char>::max())
 		std::cout << "char: impossible" << std::endl;
 	else if (isprint(static_cast<unsigned char>(value)))
-		std::cout << "char: " << static_cast<char>(value) << std::endl;
+		std::cout << "char: '" << static_cast<char>(value) << "'" << std::endl;
 	else
 		std::cout << "char: " << "Non displayable" << std::endl;
 	if(value < std::numeric_limits<int>::max() && value > std::numeric_limits<int>::min())

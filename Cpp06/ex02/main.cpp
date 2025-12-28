@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/26 06:18:28 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/27 23:04:01 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/12/28 04:52:39 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,14 @@
 
 int main()
 {
-	Base *mangoloko = generate();
-	Base &temp = *mangoloko;
+	Base *base_ptr = generate();
+	Base &base_ref = *base_ptr;
 	
-	log("mangoloko");
-	identify(mangoloko);
-	log("temp");
-	identify(temp);
+	log("base_ptr");
+	identify(base_ptr);
+	log("base_ref");
+	identify(base_ref);
 
-	delete mangoloko;
+	delete base_ptr;
 	return 0;
 }

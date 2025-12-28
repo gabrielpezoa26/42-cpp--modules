@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/27 17:49:32 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/27 23:24:32 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/12/28 00:03:56 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,6 @@ Base *generate()
 
 	Base *instance = NULL;
 	static bool seed_flag = false;
-
 	if (!seed_flag)
 	{
 		srand(time(NULL));
