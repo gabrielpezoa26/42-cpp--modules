@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/27 17:51:02 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/27 19:01:30 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/12/27 23:23:56 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,19 +17,23 @@
 #include <cstdlib>
 #include <ctime>
 
+#define PURPLE "\033[35m"
+#define RESET "\033[0m"
 #define DEBUG true
 
 class Base
 {
 	public:
+		Base();
 		virtual ~Base();
 };
 
-
-Base* generate(void);
-// void identify(Base* p);
-// void identify(Base& p);
+/* ------- functions -------*/
+Base * generate(void);
+void identify(Base* p);
+void identify(Base& p);
 
 void log(std::string message);
+void printDebug(std::string message);
 
 #endif

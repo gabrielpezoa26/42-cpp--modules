@@ -1,4 +1,4 @@
-NAME = identify
+NAME = base
 OBJECTS = objects/main.o objects/Base.o objects/A.o objects/B.o objects/C.o
 
 CC = c++

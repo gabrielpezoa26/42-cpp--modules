@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/26 05:41:45 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/26 05:53:28 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/12/27 23:07:17 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 #define RESET "\033[0m"
 
 #include <iostream>
-#define DEBUG true
+#define DEBUG false
 void log(std::string message);
 void printDebug(std::string message);
 

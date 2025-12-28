@@ -6,12 +6,12 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/27 17:49:37 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/27 18:24:06 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/12/27 22:46:57 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "A.hpp"
 
-A::A() {if (DEBUG) log("A-> Constructor called");}
+A::A() {if (DEBUG) printDebug("A-> Constructor called");}
 
-A::~A(){ if(DEBUG) log("A-> Destructor called");}
+A::~A(){ if(DEBUG) printDebug("A-> Destructor called");}

@@ -1,22 +1,19 @@
-25/12/25
+27/12/25
 
-ex00:
-	-> detalhes finais
-
-
-
-ex01:
-	-> estrutura da classe Serializer
-	-> .cpp serializer
-
-	->main()
+ex02:
+	-> Base* generate(void);
+	-> void identify(Base* p);
+	-> void identify(Base& p);
+	-> main()
 
 
 
+finalizar:
 
-links:
-	https://www.geeksforgeeks.org/cpp/type-conversion-in-c/
+	-> revisar arquivos
+		-> debug flags
+		-> nomes
 
-	https://www.w3schools.com/cpp//cpp_type_casting.asp
+	-> apagar tests.txt
 
-	https://stackoverflow.com/questions/70594562/why-cant-conversion-to-non-scalar-types-be-performed-if-a-suitable-assignment-o
+	-> apagar notes.txt
