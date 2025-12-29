@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/25 16:02:21 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/26 10:47:45 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2025/12/29 14:21:08 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,9 +27,9 @@ int main(void)
 	std::cout << "Deserialized Address: " << new_pointer << std::endl;
 
 	if (pointer == new_pointer)
-		log("Sucess: both pointers are identical");
+		log("Sucess! both pointers are identical");
 	else
-		log("Error: pointers differ");
+		log("Error! pointers differ");
 	delete pointer;
 	return 0;
 }

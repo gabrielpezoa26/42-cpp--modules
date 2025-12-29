@@ -32,7 +32,6 @@ fclean: clean
 	rm -f $(NAME)
 
 
-#for debugging
 char:all
 	./$(NAME) c
 int:all
