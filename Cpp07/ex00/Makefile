@@ -1,5 +1,5 @@
-NAME = a.out
-OBJECTS = objects/main.o objects/whatever.o
+NAME = templates
+OBJECTS = objects/main.o
 
 CC = c++
 CFLAGS = -Wall -Wextra -Werror -std=c++98
@@ -17,10 +17,6 @@ $(OBJ_DIR):
 
 objects/main.o: main.cpp
 	$(CC) $(CFLAGS) -c main.cpp -o objects/main.o
-
-objects/whatever.o: whatever.cpp
-	$(CC) $(CFLAGS) -c whatever.cpp -o objects/whatever.o
-
 
 clean:
 	rm -rf $(OBJ_DIR)

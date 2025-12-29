@@ -1,0 +1,20 @@
+29/12/25
+
+
+ex00:
+	-> revisar templates
+	-> revisar main
+
+
+
+
+links:
+	https://medium.com/@alishoo108/exploring-the-templates-in-c-71d765e976de
+
+	https://en.cppreference.com/w/cpp/language/templates.html
+
+	https://www.geeksforgeeks.org/cpp/templates-cpp/
+
+	https://www.geeksforgeeks.org/cpp/containers-cpp-stl/
+
+	https://www.geeksforgeeks.org/cpp/c-magicians-stl-algorithms/

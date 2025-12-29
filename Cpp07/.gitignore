@@ -1,6 +1,8 @@
 .vscode/
-
 *.o
 
+
+
 #binaries
-a.out
+templates
+iter
