@@ -6,6 +6,9 @@ ex00:
 	-> revisar main
 
 
+ex01:
+	-> implementar main()
+
 
 
 links:

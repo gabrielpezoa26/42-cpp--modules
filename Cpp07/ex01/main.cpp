@@ -6,13 +6,28 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 19:27:05 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/29 20:12:50 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/02 15:20:37 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <iostream>
+#include "iter.hpp"
+
+void printIt(int n)
+{
+	std::cout << n << std::endl;
+}
+
+void printString(std::string str)
+{
+	std::cout << str << std::endl;
+}
 
 int main()
 {
-	std::cout << "compiled!" << std::endl;
+	int nums[] = {10, 20, 30};
+	const std::string words[] = {"aaa", "bbb", "ccc"};
+
+	iter(nums, 3, printIt);
+	iter(words, 3, printString);
+	return 0;
 }

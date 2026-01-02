@@ -1,5 +1,5 @@
 NAME = iter
-OBJECTS = objects/main.o objects/iter.o
+OBJECTS = objects/main.o
 
 CC = c++
 CFLAGS = -Wall -Wextra -Werror -std=c++98
@@ -18,8 +18,6 @@ $(OBJ_DIR):
 objects/main.o: main.cpp
 	$(CC) $(CFLAGS) -c main.cpp -o objects/main.o
 
-objects/iter.o: iter.cpp
-	$(CC) $(CFLAGS) -c iter.cpp -o objects/iter.o
 
 clean:
 	rm -rf $(OBJ_DIR)
