@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 17:24:28 by gcesar-n          #+#    #+#             */
-/*   Updated: 2025/12/29 20:06:10 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/03 12:01:19 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,9 +46,5 @@ template <typename T> T max(T &x, T &y)
 
 	
 }
-
-/* ------- utilities ------- */
-void log(std::string message);
-void printDebug(std::string message);
 
 #endif
