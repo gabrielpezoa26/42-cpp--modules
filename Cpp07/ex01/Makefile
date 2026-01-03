@@ -18,7 +18,6 @@ $(OBJ_DIR):
 objects/main.o: main.cpp
 	$(CC) $(CFLAGS) -c main.cpp -o objects/main.o
 
-
 clean:
 	rm -rf $(OBJ_DIR)
 
