@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 19:27:02 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/03 12:11:53 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/03 16:04:40 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ void iter(T *arr, const int len, function f)
 		f(arr[i]);
 }
 
-/* ------- utilities -------*/
+/* ------- utilities ------- */
 void log(std::string message);
 void printInt(int n);
 void printString(std::string str);
