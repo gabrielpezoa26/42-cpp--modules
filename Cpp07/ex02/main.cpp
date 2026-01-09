@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:31 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/02 21:14:19 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/09 16:54:52 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,6 @@
 
 int main()
 {
-	std::cout << "compiled" << std::endl;
+	Array<int> x;
 	return 0;
 }

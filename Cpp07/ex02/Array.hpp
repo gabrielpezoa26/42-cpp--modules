@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:35 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/08 18:36:09 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/08 19:11:36 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,21 +25,25 @@ class Array
 {
 	private:
 		T *array;
-		int size;
+		unsigned int size;
 
 	public:
 		Array();
 		Array(unsigned int n);
 		Array(const Array& other);
 		Array& operator=(const Array& other);
+		~Array();
 
 		int getSize();
 
-		class mangoloko : public std::exception
+		class outSideRangeException : public std::exception
 		{
 			public:
 				virtual const char *what() const throw();
 		};
+
+		T &operator[](unsigned int n);
+		const T &operator[](unsigned int n) const;
 };
 
 void log(std::string message);
