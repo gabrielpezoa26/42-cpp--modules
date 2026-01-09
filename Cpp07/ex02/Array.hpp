@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:35 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/08 19:11:36 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/09 17:02:56 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 
 #define PURPLE "\033[35m"
 #define RESET "\033[0m"
-#define DEBUG true
+#define DEBUG_FLAG true
 
 template <typename T>
 class Array
@@ -34,7 +34,7 @@ class Array
 		Array& operator=(const Array& other);
 		~Array();
 
-		int getSize();
+		unsigned int getSize();
 
 		class outSideRangeException : public std::exception
 		{
@@ -49,4 +49,5 @@ class Array
 void log(std::string message);
 void printDebug(std::string message);
 
+#include "Array.tpp"
 #endif

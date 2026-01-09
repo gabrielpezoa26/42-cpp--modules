@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 19:08:55 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/09 16:55:01 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/09 17:05:38 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,9 +17,7 @@ Array<T>::Array() : array(NULL), size(0)
 {
 	if (DEBUG_FLAG)
 		printDebug("Array-> Default constructor called");
-
-	return Array[];
-	
+	return ;
 }
 
 template <typename T>
@@ -51,13 +49,11 @@ Array<T>::Array(const Array &other) : array(NULL), size(other._size)
 template <typename T>
 Array<T> &Array<T>::operator=(const Array &other)
 {
-	if (DEBUG_FLAG)
-		std::cout << "Array-> Copy constructor called" << std::endl;
 	if (this != &other)
 	{
 		if (size > 0)
 		{
-			delete[] _array;
+			delete[] array;
 			array = NULL;
 		}
 		if (other.size > 0)
@@ -74,12 +70,15 @@ Array<T> &Array<T>::operator=(const Array &other)
 template <typename T>
 Array<T>::~Array ()
 {
+	if (DEBUG_FLAG)
+		printDebug("Array-> Destructor called");
 	delete[] array;
 	array = NULL;
 	return ;
 }
 
-unsigned int Array::getSize()
+template <typename T>
+unsigned int Array<T>::getSize()
 {
 	return size;
 }
