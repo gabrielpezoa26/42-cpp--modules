@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 19:08:55 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/18 21:21:36 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/19 13:47:08 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -84,16 +84,16 @@ unsigned int Array<T>::getSize()
 }
 
 template <typename T>
-const char *Array<T>::outSideRangeException::what() const throw()
+const char *Array<T>::outOfRangeException::what() const throw()
 {
-	return ("exception-> vishhh");
+	return ("Array-> parameter is out of array range!");
 }
 
 template <typename T>
 T &Array<T>::operator[](unsigned int n)
 {
 	if (n >= size)
-		throw (Array<T>::outSideRangeException());
+		throw (Array<T>::outOfRangeException());
 	else
 		return (array[n]);
 }
@@ -102,7 +102,7 @@ template <typename T>
 const T &Array<T>::operator[](unsigned int n) const
 {
 	if (n >= size)
-		throw (Array<T>::outSideRangeException());
+		throw (Array<T>::outOfRangeException());
 	else
 		return (array[n]);
 }

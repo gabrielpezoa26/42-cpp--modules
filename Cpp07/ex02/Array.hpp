@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:35 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/18 21:18:39 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/19 13:43:02 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,7 @@ class Array
 
 		unsigned int getSize();
 
-		class outSideRangeException : public std::exception
+		class outOfRangeException : public std::exception
 		{
 			public:
 				virtual const char *what() const throw();
