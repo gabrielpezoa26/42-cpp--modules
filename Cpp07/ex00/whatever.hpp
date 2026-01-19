@@ -15,9 +15,6 @@
 
 #include <iostream>
 
-#define PURPLE "\033[35m"
-#define RESET "\033[0m"
-
 template <typename T>
 void swap(T &a, T &b)
 {
