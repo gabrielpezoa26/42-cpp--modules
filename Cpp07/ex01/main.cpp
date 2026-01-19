@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 19:27:05 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/03 16:04:37 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/18 21:08:31 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,12 +15,15 @@
 int main()
 {
 	int integer_array[] = {10, 20, 30};
+	double double_array[] = {1.1, 2.2, 3.3};
 	const std::string str_array[] = {"aaa", "bbb", "ccc"};
 
-	log("testing iter with int array");
+	log("testing with int array");
 	iter(integer_array, 3, printInt);
-	log("now testing iter with strings array");
+	log("now testing with strings array");
 	iter(str_array, 3, printString);
+	log("now testing with doubles array");
+	iter(double_array, 3, printDouble);
 	return 0;
 }
 
@@ -33,6 +36,11 @@ void log(std::string message)
 }
 
 void printInt(int n)
+{
+	std::cout << n << std::endl;
+}
+
+void printDouble(double n)
 {
 	std::cout << n << std::endl;
 }

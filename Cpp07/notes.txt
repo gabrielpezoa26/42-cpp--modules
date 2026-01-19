@@ -1,13 +1,12 @@
 29/12/25
 
+ex02:
+	-> testes na main()
+	-> revisar classe Array
 
-ex00:
-	-> revisar templates
-	-> revisar main
-
-
-ex01:
-	-> implementar main()
+geral:
+	-> revisar nomes
+	-> revisar logica geral
 
 
 
