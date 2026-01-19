@@ -6,12 +6,12 @@ ex01:
 
 ex02:
 	-> testes na main()
-		-> construtor sem parametro
-		-> construtor com parametro
-		-> construtor cópia
+		-> construtor sem parametro   ok
+		-> construtor com parametro  ok
+		-> construtor cópia           ok
 		-> colchete []
 		-> exception
-		-> size()
+		-> size()         ok
 
 
 
