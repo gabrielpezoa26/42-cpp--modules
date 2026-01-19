@@ -15,10 +15,6 @@ ex02:
 
 
 
-geral:
-	-> revisar nomes
-	-> revisar logica geral
-
 
 
 links:

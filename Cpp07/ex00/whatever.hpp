@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 17:24:28 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/19 11:40:59 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/19 12:11:00 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,33 +18,28 @@
 #define PURPLE "\033[35m"
 #define RESET "\033[0m"
 
-template <typename T> void swap(T &x, T &y)
+template <typename T>
+void swap(T &a, T &b)
 {
-	T temp;
-
-	temp = x;
-	x = y;
-	y = temp;
+	T temp = a;
+	a = b;
+	b = temp;
 }
 
-template <typename T> T min(T &x, T &y)
+template <typename T>
+T const &min(T const &x, T const &y)
 {
 	if (x < y)
 		return x;
-	else if (x > y)
-		return y;
 	return y;
 }
 
-template <typename T> T max(T &x, T &y)
+template <typename T>
+T const &max(T const &x, T const &y)
 {
 	if (x > y)
 		return x;
-	else if (x < y)
-		return y;
 	return y;
-
-	
 }
 
 #endif
