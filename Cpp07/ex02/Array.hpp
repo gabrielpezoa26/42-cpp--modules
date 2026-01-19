@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:35 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/09 17:02:56 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/18 21:18:39 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,4 +50,5 @@ void log(std::string message);
 void printDebug(std::string message);
 
 #include "Array.tpp"
+
 #endif

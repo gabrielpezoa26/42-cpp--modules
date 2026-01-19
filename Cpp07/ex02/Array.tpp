@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 19:08:55 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/09 17:05:38 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/18 21:21:36 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ Array<T>::Array(unsigned int n) : array(NULL), size(n)
 }
 
 template <typename T>
-Array<T>::Array(const Array &other) : array(NULL), size(other._size)
+Array<T>::Array(const Array &other) : array(NULL), size(other.size)
 {
 	if (DEBUG_FLAG)
 		printDebug("Array-> Copy constructor called");
