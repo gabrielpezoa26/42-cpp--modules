@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 19:08:55 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/19 13:47:08 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/19 14:24:58 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -78,7 +78,7 @@ Array<T>::~Array ()
 }
 
 template <typename T>
-unsigned int Array<T>::getSize()
+unsigned int Array<T>::Size()
 {
 	return size;
 }
@@ -86,7 +86,7 @@ unsigned int Array<T>::getSize()
 template <typename T>
 const char *Array<T>::outOfRangeException::what() const throw()
 {
-	return ("Array-> parameter is out of array range!");
+	return ("exception caught: parameter is out of array range!");
 }
 
 template <typename T>
@@ -108,4 +108,5 @@ const T &Array<T>::operator[](unsigned int n) const
 }
 
 void log(std::string message) { std::cout << message << std::endl;}
+void logColor(std::string message, std::string color) { std::cout << color << message << RESET << std::endl;}
 void printDebug(std::string message) { std::cout << PURPLE << message << RESET << std::endl;}

@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:31 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/19 13:49:49 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/19 14:25:10 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void testSizeFunction();
 
 int main()
 {
-	testConstructors();
+	// testConstructors();
 	testSubscriptOperator();
 	testException();
 	testSizeFunction();
@@ -30,64 +30,75 @@ int main()
 
 
 /* ------- tests ------- */
-void testConstructors()
-{
-	log("testing constructors");
-	try
-	{
-		Array<int> x;
-		Array<double> y(10);
-		Array<int> z(x);
-	}
-	catch(const std::exception& e)
-	{
-		std::cerr << e.what() << '\n';
-	}
-}
+// void testConstructors()
+// {
+// 	log("testing constructors");
+// 	try
+// 	{
+// 		Array<int> x;
+// 		Array<double> y(10);
+// 		Array<int> z(x);
+// 	}
+// 	catch(const std::exception& e)
+// 	{
+// 		std::cerr << e.what() << '\n';
+// 	}
+// }
 
 void testSubscriptOperator()
 {
-	Array<double> example_array(10);
-	log("testing subscript operator []");
+	logColor("testing subscript [] operator", BLUE);
+	Array<int> example_array(5);
 	try
 	{
-		std::cout << example_array[3] << std::endl;
+		example_array[0] = 1;
+		example_array[1] = 2;
+		std::cout << "index 0 = " << example_array[0] << std::endl;
+		std::cout << "index 1 = " << example_array[1] << std::endl;
 	}
 	catch(const std::exception& e)
 	{
 		std::cerr << e.what() << '\n';
 	}
-	
 }
 
 void testException()
 {
-	log("testing exception");
-	Array<int> example_array(3);
+	logColor("testing exception handling", BLUE);
+	Array<int> arr(5);
 	try
 	{
-		std::cout << example_array[4];
-
+		std::cout << "trying to access index 10" << std::endl;
+		arr[10] = 5;
 	}
 	catch(const std::exception& e)
 	{
 		std::cerr << e.what() << '\n';
 	}
-	
+	try
+	{
+		std::cout << "trying to access index -1" << std::endl;
+		arr[-1] = 5;
+	}
+	catch(const std::exception& e)
+	{
+		std::cerr << e.what() << '\n';
+	}
 }
 
 void testSizeFunction()
 {
-	log("testing size() function");
+	logColor("testing Size() function", BLUE);
 	Array<int> example_array(10);
+	Array<double> array_example(9999999);
 	try
 	{
-		std::cout << "the size = " << example_array.getSize() << std::endl;
+		std::cout << "size = " << example_array.Size() << std::endl;
+		std::cout << "size = " << array_example.Size() << std::endl;
 
 	}
 	catch(const std::exception& e)
 	{
 		std::cerr << e.what() << '\n';
 	}
-	
 }
