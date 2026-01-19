@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:31 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/19 14:25:10 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/19 16:01:08 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void testSizeFunction();
 
 int main()
 {
-	// testConstructors();
+	testConstructors();
 	testSubscriptOperator();
 	testException();
 	testSizeFunction();
@@ -30,20 +30,25 @@ int main()
 
 
 /* ------- tests ------- */
-// void testConstructors()
-// {
-// 	log("testing constructors");
-// 	try
-// 	{
-// 		Array<int> x;
-// 		Array<double> y(10);
-// 		Array<int> z(x);
-// 	}
-// 	catch(const std::exception& e)
-// 	{
-// 		std::cerr << e.what() << '\n';
-// 	}
-// }
+void testConstructors()
+{
+	logColor("testing constructors", BLUE);
+	try
+	{
+		Array<int> empty_array;
+		Array<int> original_array(5);
+		original_array[0] = 1;
+
+		Array<int> array_copy(original_array);
+		original_array[0] = 2;
+		std::cout << "original: " << original_array[0] << std::endl;
+		std::cout << "copy: " << array_copy[0] << std::endl;
+	}
+	catch(const std::exception& e)
+	{
+		std::cerr << e.what() << '\n';
+	}
+}
 
 void testSubscriptOperator()
 {

@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:35 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/19 14:25:54 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/19 15:32:08 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 
 #include <iostream>
 #include <exception>
-
 
 #define BLUE "\033[34m"
 #define RED "\033[31m"
