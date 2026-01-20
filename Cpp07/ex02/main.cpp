@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:31 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/19 16:01:08 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/20 11:21:14 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ int main()
 /* ------- tests ------- */
 void testConstructors()
 {
-	logColor("testing constructors", BLUE);
+	logColor("testing constructors and deep copy", BLUE);
 	try
 	{
 		Array<int> empty_array;
@@ -56,8 +56,8 @@ void testSubscriptOperator()
 	Array<int> example_array(5);
 	try
 	{
-		example_array[0] = 1;
-		example_array[1] = 2;
+		example_array[0] = 42;
+		example_array[1] = 84;
 		std::cout << "index 0 = " << example_array[0] << std::endl;
 		std::cout << "index 1 = " << example_array[1] << std::endl;
 	}
@@ -70,6 +70,7 @@ void testSubscriptOperator()
 void testException()
 {
 	logColor("testing exception handling", BLUE);
+	log("created array with size 5");
 	Array<int> example_array(5);
 	try
 	{
