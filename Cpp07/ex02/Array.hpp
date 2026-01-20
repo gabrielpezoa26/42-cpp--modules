@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/02 18:36:35 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/19 15:32:08 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/20 12:49:03 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,6 +47,9 @@ class Array
 		const T &operator[](unsigned int n) const;
 };
 
+
+
+/* ------- utilities ------- */
 void log(std::string message);
 void logColor(std::string message, std::string color);
 void printDebug(std::string message);

@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 19:27:02 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/19 12:22:08 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/20 12:57:31 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,12 @@ void iter(T *arr, int const len, void (*f)(T const &))
 		f(arr[i]);
 }
 
+template <typename T>
+void iter(T *arr, int len, void (*f)(T &))
+{
+	for (int i = 0; i < len; i++)
+		f(arr[i]);
+}
 
 
 /* ------- utilities ------- */
