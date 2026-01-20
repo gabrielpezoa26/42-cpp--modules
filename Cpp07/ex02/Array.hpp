@@ -17,7 +17,6 @@
 #include <exception>
 
 #define BLUE "\033[34m"
-#define RED "\033[31m"
 #define PURPLE "\033[35m"
 #define RESET "\033[0m"
 #define DEBUG_FLAG false

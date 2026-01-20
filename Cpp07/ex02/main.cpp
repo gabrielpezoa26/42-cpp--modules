@@ -70,11 +70,11 @@ void testSubscriptOperator()
 void testException()
 {
 	logColor("testing exception handling", BLUE);
-	Array<int> arr(5);
+	Array<int> example_array(5);
 	try
 	{
 		std::cout << "trying to access index 10" << std::endl;
-		arr[10] = 5;
+		example_array[10] = 5;
 	}
 	catch(const std::exception& e)
 	{
@@ -83,7 +83,7 @@ void testException()
 	try
 	{
 		std::cout << "trying to access index -1" << std::endl;
-		arr[-1] = 5;
+		example_array[-1] = 5;
 	}
 	catch(const std::exception& e)
 	{
