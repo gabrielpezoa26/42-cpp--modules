@@ -1,0 +1,10 @@
+22/01/26
+
+ex00:
+	->containers
+	
+
+
+
+links:
+	https://cplusplus.com/reference/array/array/
