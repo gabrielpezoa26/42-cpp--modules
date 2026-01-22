@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/22 10:11:13 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/22 11:03:59 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/22 13:01:35 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,15 @@
 template <typename T>
 typename T::iterator easyfind(T &array, int to_find)
 {
-	typename T::iterator mango = std::find(array.begin(), array.end(), to_find);
-	if (mango == array.end())
-		std::cout << "aaaaa" << std::endl;
-	return mango;
+	typename T::iterator index = std::find(array.begin(), array.end(), to_find);
+	if (index == array.end())
+		throw notMatchException();
+	return index;
+}
+
+const char *notMatchException::what() const throw()
+{
+	return ("vishhhh exception");
 }
 
 

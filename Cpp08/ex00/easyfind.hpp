@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/22 10:10:55 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/22 10:53:03 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/22 13:01:17 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,12 @@
 
 template <typename T>
 typename T::iterator easyfind(T &a, int to_find);
+
+class notMatchException : public std::exception
+{
+	public:
+		virtual const char *what() const throw();
+};
 
 
 
