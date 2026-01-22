@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/22 10:10:55 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/22 10:28:24 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/22 10:53:03 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,9 +15,10 @@
 
 #include <iostream>
 #include <exception>
+#include <algorithm>
 
 template <typename T>
-std::string easyfind(T &a, int to_find);
+typename T::iterator easyfind(T &a, int to_find);
 
 
 
