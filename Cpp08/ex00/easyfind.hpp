@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/22 10:10:55 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/23 13:05:17 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/23 16:39:26 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,13 +17,13 @@
 #include <exception>
 #include <algorithm>
 #include <vector>
+#include <list>
 
-#define GREEN "\033[32m"
-#define RED "\033[31m"
 #define BLUE "\033[34m"
-#define PURPLE "\033[35m"
 #define YELLOW "\033[33m"
+#define PURPLE "\033[35m"
 #define RESET "\033[0m"
+#define DEBUG true
 
 template <typename T>
 typename T::iterator easyfind(T &a, int to_find);
@@ -38,6 +38,8 @@ class notMatchException : public std::exception
 
 /* ------- utilities -------*/
 void log(std::string message);
+void logColor(std::string message, std::string color);
+void printDebug(std::string message);
 
 
 #include "easyfind.tpp"

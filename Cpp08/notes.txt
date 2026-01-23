@@ -1,7 +1,6 @@
 22/01/26
 
 ex00:
-	->containers
 	-> implementar testes main()
 	
 
