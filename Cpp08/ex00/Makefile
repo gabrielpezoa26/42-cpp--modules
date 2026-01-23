@@ -24,7 +24,7 @@ clean:
 fclean: clean
 	rm -f $(NAME)
 
-run:
+run: all
 	./$(NAME)
 
 val: all

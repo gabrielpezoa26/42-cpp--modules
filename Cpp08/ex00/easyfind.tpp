@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/22 10:11:13 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/22 13:01:35 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/23 13:05:19 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,4 +32,9 @@ const char *notMatchException::what() const throw()
 void log(std::string message)
 {
 	std::cout << message << std::endl;
+}
+
+void logColor(std::string message, std::string color)
+{
+	std::cout << color << message << RESET << std::endl;
 }

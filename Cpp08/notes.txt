@@ -2,6 +2,7 @@
 
 ex00:
 	->containers
+	-> implementar testes main()
 	
 
 
