@@ -1,13 +1,7 @@
 26/01/26
 
 ex01:
-	-> terminar classe Span
-		-> shortestSpan
-		-> nomes
-	-> testes na main
-	-> organizar output
+	-> revisar testes main()
 
-
-
-links:
-	https://cplusplus.com/reference/array/array/
+ex02:
+	-> estudar container Stack

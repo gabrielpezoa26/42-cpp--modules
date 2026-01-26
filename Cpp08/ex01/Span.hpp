@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:11 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 16:47:40 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 17:42:48 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,7 @@
 
 #define BLUE "\033[34m"
 #define YELLOW "\033[33m"
+#define RED "\033[31m"
 #define RESET "\033[0m"
 
 class Span
@@ -49,7 +50,7 @@ class Span
 				virtual const char *what() const throw();
 		};
 		
-		class noSpanFoundException : public std::exception
+		class noSpanPresent : public std::exception
 		{
 			public:
 				virtual const char *what() const throw();
