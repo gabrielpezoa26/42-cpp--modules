@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:08 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 17:46:57 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 19:10:48 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -84,6 +84,7 @@ const char *Span::noSpanPresent::what() const throw()
 {
 	return ("Exception caught: there is no span present");
 }
+
 
 
 /* ------- utilities ------- */
