@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:11 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/25 19:22:07 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 13:28:54 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,30 +17,42 @@
 #include <exception>
 #include <vector>
 
+#define RED "\033[31m"
+#define BLUE "\033[34m"
+#define PURPLE "\033[35m"
+#define YELLOW "\033[33m"
+#define RESET "\033[0m"
+
 class Span
 {
 	private:
 		std::vector<int> mangoloko;
-		int size;
+		unsigned int size;
+
+
 	public:
 		Span();
+		Span(unsigned int n);
 		Span(const Span& other);
 		Span& operator=(const Span& other);
 		~Span();
 
-	void addNumber();
-	int shortestSpan();
-	int longestSpan();
+		void addNumber(int value);
+		int shortestSpan();
+		int longestSpan();
+		void printSpan();
 
-	class mangolokoException : public std::exception
-	{
-		public:
-			virtual const char *what() const throw();
-	};
+		class mangolokoException : public std::exception
+		{
+			public:
+				virtual const char *what() const throw();
+		};
 };
+
+
 
 /* ------- utilities ------- */
 void log(std::string message);
-
+void logColor(std::string message, std::string color);
 
 #endif

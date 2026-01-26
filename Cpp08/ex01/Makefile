@@ -18,8 +18,8 @@ $(OBJ_DIR):
 objects/main.o: main.cpp
 	$(CC) $(CFLAGS) -c main.cpp -o objects/main.o
 
-objects/Span.o: main.cpp
-	$(CC) $(CFLAGS) -c main.cpp -o objects/main.o
+objects/Span.o: Span.cpp
+	$(CC) $(CFLAGS) -c Span.cpp -o objects/Span.o
 
 clean:
 	rm -rf $(OBJ_DIR)

@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:02 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/24 12:42:00 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 13:23:25 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,19 @@
 
 int main()
 {
-	// Span sp = Span(5);
-	// sp.addNumber(6);
-	// sp.addNumber(3);
-	// sp.addNumber(17);
-	// sp.addNumber(9);
-	// sp.addNumber(11);
+	Span sp = Span(5);
+	logColor(" ========== SUBJECT TESTS ========== ", BLUE);
+	sp.addNumber(6);
+	sp.addNumber(3);
+	sp.addNumber(17);
+	sp.addNumber(9);
+	sp.addNumber(11);
+	sp.addNumber(12); // aaaaaaaaa
+
+	sp.printSpan();
 	// std::cout << sp.shortestSpan() << std::endl;
 	// std::cout << sp.longestSpan() << std::endl;
-	log("compiled!");
+	
+	// ...
 	return 0;
 }
