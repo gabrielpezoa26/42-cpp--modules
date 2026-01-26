@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:08 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 16:53:00 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 17:46:57 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,8 +50,8 @@ void Span::addMultipleNumbers(int start, int end)
 
 int Span::shortestSpan()
 {
-	if (size <= 1)
-		throw noSpanFoundException();
+	if (numbers.size() <= 1)
+		throw noSpanPresent();
 	std::vector<int> sorted_vector = numbers;
 	std::sort(sorted_vector.begin(), sorted_vector.end());
 	int result = std::numeric_limits<int>::max();
@@ -66,8 +66,8 @@ int Span::shortestSpan()
 
 int Span::longestSpan()
 {
-	if (size <= 1)
-		throw noSpanFoundException();
+	if (numbers.size() <= 1)
+		throw noSpanPresent();
 	std::vector<int> sorted_vector = numbers;
 	std::sort(sorted_vector.begin(), sorted_vector.end());
 	int result = sorted_vector.back() - sorted_vector.front();
@@ -80,7 +80,7 @@ const char *Span::noSpaceLeftException::what() const throw()
 	return ("Exception caught: this span has no space left!");
 }
 
-const char *Span::noSpanFoundException::what() const throw()
+const char *Span::noSpanPresent::what() const throw()
 {
 	return ("Exception caught: there is no span present");
 }
