@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:08 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 13:25:26 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 13:41:53 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ Span& Span::operator=(const Span &s)
 void Span::addNumber(int value)
 {
 	if (mangoloko.size() >= size)
-		log("vishhh");
+		throw fullSpanException();
 	mangoloko.push_back(value);
 }
 
@@ -47,16 +47,18 @@ void Span::addNumber(int value)
 	
 // }
 
+const char *Span::fullSpanException::what() const throw()
+{
+	return ("Exception caught: this span is already full!");
+}
+
+const char *Span::noSpanFoundException::what() const throw()
+{
+	return ("Exception caught: tried to add more numbers than possible!");
+}
 
 
 /* ------- utilities ------- */
-void log(std::string message) { std::cout << message << std::endl;}
-
-void logColor(std::string message, std::string color)
-{
-	std::cout << color << message << RESET << std::endl;
-}
-
 void Span::printSpan()
 {
 	logColor("printing span info: ", YELLOW);
@@ -65,4 +67,14 @@ void Span::printSpan()
 	for (size_t i = 0; i < mangoloko.size(); i++)
 		std::cout << mangoloko[i] << " ";
 	std::cout << std::endl;
+}
+
+void log(std::string message)
+{
+	std::cout << message << std::endl;
+}
+
+void logColor(std::string message, std::string color)
+{
+	std::cout << color << message << RESET << std::endl;
 }

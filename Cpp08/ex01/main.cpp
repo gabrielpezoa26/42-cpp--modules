@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:02 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 13:23:25 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 13:38:43 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ int main()
 	sp.addNumber(17);
 	sp.addNumber(9);
 	sp.addNumber(11);
-	sp.addNumber(12); // aaaaaaaaa
+	// sp.addNumber(12); // aaaaaaaaa
 
 	sp.printSpan();
 	// std::cout << sp.shortestSpan() << std::endl;

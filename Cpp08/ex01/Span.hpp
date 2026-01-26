@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:11 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 13:28:54 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 13:41:31 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,7 +42,13 @@ class Span
 		int longestSpan();
 		void printSpan();
 
-		class mangolokoException : public std::exception
+		class fullSpanException : public std::exception
+		{
+			public:
+				virtual const char *what() const throw();
+		};
+		
+		class noSpanFoundException : public std::exception
 		{
 			public:
 				virtual const char *what() const throw();
