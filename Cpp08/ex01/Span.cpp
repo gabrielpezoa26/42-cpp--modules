@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:08 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 16:16:04 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 16:53:00 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,8 +33,19 @@ Span& Span::operator=(const Span &s)
 void Span::addNumber(int value)
 {
 	if (numbers.size() >= size)
-		throw fullSpanException();
+		throw noSpaceLeftException();
 	numbers.push_back(value);
+}
+
+void Span::addMultipleNumbers(int start, int end)
+{
+	while(start <= end)
+	{
+		if (numbers.size() >= size)
+			throw noSpaceLeftException();
+		numbers.push_back(start);
+		start++;
+	}
 }
 
 int Span::shortestSpan()
@@ -64,14 +75,14 @@ int Span::longestSpan()
 	
 }
 
-const char *Span::fullSpanException::what() const throw()
+const char *Span::noSpaceLeftException::what() const throw()
 {
-	return ("Exception caught: this span is already full!");
+	return ("Exception caught: this span has no space left!");
 }
 
 const char *Span::noSpanFoundException::what() const throw()
 {
-	return ("Exception caught: tried to add more numbers than possible!");
+	return ("Exception caught: there is no span present");
 }
 
 

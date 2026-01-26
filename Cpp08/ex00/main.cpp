@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/22 10:10:59 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/24 12:41:45 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 16:42:35 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,13 +14,13 @@
 
 void testVector();
 void testList();
-void testException();
+void testExceptions();
 
 int main()
 {
 	testVector();
 	testList();
-	testException();
+	testExceptions();
 	return 0;
 }
 
@@ -74,7 +74,7 @@ void testList()
 	}
 }
 
-void testException()
+void testExceptions()
 {
 	logColor(" ----------EXCEPTION ---------- ", BLUE);
 	std::vector<int> example_vector_exception;

@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:11 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 16:15:43 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 16:47:40 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,11 +38,12 @@ class Span
 		~Span();
 
 		void addNumber(int value);
+		void addMultipleNumbers(int start, int end);
 		int shortestSpan();
 		int longestSpan();
 		void printSpan();
 
-		class fullSpanException : public std::exception
+		class noSpaceLeftException : public std::exception
 		{
 			public:
 				virtual const char *what() const throw();
