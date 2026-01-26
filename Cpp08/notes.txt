@@ -1,8 +1,11 @@
-22/01/26
+26/01/26
 
-ex00:
-	-> implementar testes main()
-	
+ex01:
+	-> terminar classe Span
+		-> shortestSpan
+		-> nomes
+	-> testes na main
+	-> organizar output
 
 
 

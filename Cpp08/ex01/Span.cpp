@@ -6,25 +6,25 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:08 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 13:41:53 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 16:16:04 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Span.hpp"
 
-Span::Span() : mangoloko(), size(0) { }
+Span::Span() : numbers(), size(0) { }
 
-Span::Span(unsigned int n) : mangoloko(), size(n) { }
+Span::Span(unsigned int n) : numbers(), size(n) { }
 
 Span::~Span() { }
 
-Span::Span(const Span& other) : mangoloko(other.mangoloko) , size(other.size) { }
+Span::Span(const Span& other) : numbers(other.numbers) , size(other.size) { }
 
 Span& Span::operator=(const Span &s)
 {
 	if (this != &s)
 	{
-		mangoloko = s.mangoloko;
+		numbers = s.numbers;
 		size = s.size;
 	}
 	return (*this);
@@ -32,20 +32,37 @@ Span& Span::operator=(const Span &s)
 
 void Span::addNumber(int value)
 {
-	if (mangoloko.size() >= size)
+	if (numbers.size() >= size)
 		throw fullSpanException();
-	mangoloko.push_back(value);
+	numbers.push_back(value);
 }
 
-// Span::shortestSpan()
-// {
-	
-// }
+int Span::shortestSpan()
+{
+	if (size <= 1)
+		throw noSpanFoundException();
+	std::vector<int> sorted_vector = numbers;
+	std::sort(sorted_vector.begin(), sorted_vector.end());
+	int result = std::numeric_limits<int>::max();
+	for (size_t i = 1; i < sorted_vector.size(); ++i)
+	{
+		int span = sorted_vector[i] - sorted_vector[i - 1];
+		if (span < result)
+			result = span;
+	}
+	return result;
+}
 
-// Span::longestSpan()
-// {
+int Span::longestSpan()
+{
+	if (size <= 1)
+		throw noSpanFoundException();
+	std::vector<int> sorted_vector = numbers;
+	std::sort(sorted_vector.begin(), sorted_vector.end());
+	int result = sorted_vector.back() - sorted_vector.front();
+	return result;
 	
-// }
+}
 
 const char *Span::fullSpanException::what() const throw()
 {
@@ -64,8 +81,8 @@ void Span::printSpan()
 	logColor("printing span info: ", YELLOW);
 	std::cout << "size = " << this->size << std::endl;
 	std::cout << "span content: " << std::endl;
-	for (size_t i = 0; i < mangoloko.size(); i++)
-		std::cout << mangoloko[i] << " ";
+	for (size_t i = 0; i < numbers.size(); i++)
+		std::cout << numbers[i] << " ";
 	std::cout << std::endl;
 }
 

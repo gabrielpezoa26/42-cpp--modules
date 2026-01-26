@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:11 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 13:41:31 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 16:15:43 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,17 +16,17 @@
 #include <iostream>
 #include <exception>
 #include <vector>
+#include <algorithm>
+#include <limits>
 
-#define RED "\033[31m"
 #define BLUE "\033[34m"
-#define PURPLE "\033[35m"
 #define YELLOW "\033[33m"
 #define RESET "\033[0m"
 
 class Span
 {
 	private:
-		std::vector<int> mangoloko;
+		std::vector<int> numbers;
 		unsigned int size;
 
 
