@@ -6,12 +6,13 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 18:48:47 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 23:42:27 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/27 11:43:28 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "MutantStack.hpp"
 
+/* ---------- canonical form ---------- */
 template <typename T>
 MutantStack<T>::MutantStack() { }
 
@@ -28,6 +29,7 @@ MutantStack<T> &MutantStack<T>::operator=(const MutantStack& other)
 
 template <typename T>
 MutantStack<T>::~MutantStack() { }
+
 
 
 /* ---------- iterators ---------- */
@@ -69,4 +71,15 @@ std::ostream& operator<<(std::ostream& outStream, const MutantStack<T> &other)
 		outStream << " ";
 	}
 	return outStream;
+}
+
+
+void log(std::string message)
+{
+	std::cout << message << std::endl;
+}
+
+void logColor(std::string message, std::string color)
+{
+	std::cout << color << message << RESET << std::endl;
 }

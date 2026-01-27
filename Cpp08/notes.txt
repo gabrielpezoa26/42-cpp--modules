@@ -1,13 +1,19 @@
-26/01/26
+27/01/26
 
-ex01:
-	-> revisar testes main()
+
 
 ex02:
 	-> estudar container Stack
-	
+	-> implementar testes main()
 
+
+
+geral:
+	-> revisar testes
+	-> revisar nomes
 
 
 links:	
 	https://www.geeksforgeeks.org/cpp/stack-in-cpp-stl/
+
+	https://stackoverflow.com/questions/69073206/why-do-we-need-stacks-when-we-already-have-vectors-which-are-even-more-powerful

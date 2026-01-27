@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 18:48:44 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 23:47:01 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/27 11:43:25 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,11 @@
 
 #include <iostream>
 #include <stack>
+
+#define BLUE "\033[34m"
+#define YELLOW "\033[33m"
+#define RED "\033[31m"
+#define RESET "\033[0m"
 
 template<typename T>
 class MutantStack : public std::stack<T>
@@ -38,6 +43,9 @@ class MutantStack : public std::stack<T>
 
 template <typename T>
 std::ostream& operator<<(std::ostream& outStream, const MutantStack<T> &other);
+
+void log(std::string message);
+void logColor(std::string message, std::string color);
 
 #include "MutantStack.tpp"
 #endif
