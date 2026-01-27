@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 18:48:44 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/27 11:43:25 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/27 17:20:56 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,7 @@
 
 #include <iostream>
 #include <stack>
+#include <list>
 
 #define BLUE "\033[34m"
 #define YELLOW "\033[33m"
