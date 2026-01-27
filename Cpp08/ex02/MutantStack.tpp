@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 18:48:47 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 22:40:53 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 23:30:09 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,3 +28,29 @@ MutantStack<T> &MutantStack<T>::operator=(const MutantStack& other)
 
 template <typename T>
 MutantStack<T>::~MutantStack() { }
+
+
+/* ---------- iterators ---------- */
+template <typename T>
+typename MutantStack<T>::iterator MutantStack<T>::begin()
+{
+	return this->c.begin();
+}
+
+template <typename T>
+typename MutantStack<T>::iterator MutantStack<T>::end()
+{
+	return this->c.end();
+}
+
+template <typename T>
+typename MutantStack<T>::const_iterator MutantStack<T>::begin() const
+{
+	return this->c.begin();
+}
+
+template <typename T>
+typename MutantStack<T>::const_iterator MutantStack<T>::end() const
+{
+	return this->c.end();
+}
