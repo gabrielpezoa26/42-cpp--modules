@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 18:48:47 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 23:30:09 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 23:42:27 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,4 +53,20 @@ template <typename T>
 typename MutantStack<T>::const_iterator MutantStack<T>::end() const
 {
 	return this->c.end();
+}
+
+template <typename T>
+std::ostream& operator<<(std::ostream& outStream, const MutantStack<T> &other)
+{
+	typename MutantStack<T>::const_iterator current_pos = other.begin();
+	typename MutantStack<T>::const_iterator end_pos = other.end();
+	outStream << "content: ";
+	while (current_pos != end_pos)
+	{
+		outStream << *current_pos;
+		current_pos++;
+	if (current_pos != end_pos)
+		outStream << " ";
+	}
+	return outStream;
 }
