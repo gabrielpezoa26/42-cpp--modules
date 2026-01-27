@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 18:48:44 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 19:02:22 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/26 21:02:13 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,10 @@
 #define MUTANT_STACK_HPP
 
 #include <iostream>
+#include <stack>
 
-class MutantStack
+template<typename T>
+class MutantStack : public std::stack<T>
 {
 	public:
 		MutantStack();
