@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:08 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 19:10:48 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/27 23:17:11 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,17 +35,6 @@ void Span::addNumber(int value)
 	if (numbers.size() >= size)
 		throw noSpaceLeftException();
 	numbers.push_back(value);
-}
-
-void Span::addMultipleNumbers(int start, int end)
-{
-	while(start <= end)
-	{
-		if (numbers.size() >= size)
-			throw noSpaceLeftException();
-		numbers.push_back(start);
-		start++;
-	}
 }
 
 int Span::shortestSpan()

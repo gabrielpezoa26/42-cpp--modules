@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:11 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 17:42:48 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/27 23:46:31 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,7 @@ class Span
 		unsigned int size;
 
 
+
 	public:
 		Span();
 		Span(unsigned int n);
@@ -39,7 +40,19 @@ class Span
 		~Span();
 
 		void addNumber(int value);
-		void addMultipleNumbers(int start, int end);
+
+		template <typename iterator>
+		void addNumber(iterator begin, iterator end)
+		{
+			while (begin != end)
+			{
+				if (numbers.size() >= size)
+					throw noSpaceLeftException();
+				numbers.push_back(*begin);
+				begin++;
+			}
+		}
+
 		int shortestSpan();
 		int longestSpan();
 		void printSpan();

@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:02 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/26 17:45:12 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/27 23:33:09 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,8 @@ int main()
 	testExceptions();
 	return 0;
 }
+
+
 
 /* ---------- tests ---------- */
 void testSubjectExamples()
@@ -43,21 +45,27 @@ void testSubjectExamples()
 
 void testAddMultipleNumbers()
 {
-	logColor(" ========== ADD MULTIPLE NUMBERS TESTS ========== ", BLUE);
-	{
-		Span sp = Span(50);
-		sp.addMultipleNumbers(7, 50);
-		sp.printSpan();
-		std::cout << "shortest span = " << sp.shortestSpan() << std::endl;
-		std::cout << "longest span = " << sp.longestSpan() << std::endl;
-	}
-	{
-		Span sp = Span(30000);
-		sp.addMultipleNumbers(1, 30000);
-		// sp.printSpan();
-		std::cout << "shortest span = " << sp.shortestSpan() << std::endl;
-		std::cout << "longest span = " << sp.longestSpan() << std::endl;
-	}
+	logColor(" ========== MULTIPLE NUMBERS TESTS ========== ", BLUE);
+	log("testing with small span");
+	Span small_span(50);
+	std::vector<int> vector1;
+	for (int i = 7; i <= 50; i++)
+		vector1.push_back(i);
+
+	small_span.addNumber(vector1.begin(), vector1.end());
+	small_span.printSpan();
+	std::cout << "shortest span = " << small_span.shortestSpan() << std::endl;
+	std::cout << "longest span = " << small_span.longestSpan() << std::endl;
+
+	log("\nnow testing with big span");
+	Span big_span(30000);
+	std::vector<int> vector2;
+	for (int i = 0; i < 30000; i++)
+		vector2.push_back(i);
+	big_span.addNumber(vector2.begin(), vector2.end());
+	// spBig.printSpan();
+	std::cout << "shortest span = " << big_span.shortestSpan() << std::endl;
+	std::cout << "longest span = " << big_span.longestSpan() << std::endl;
 }
 
 void testExceptions()
