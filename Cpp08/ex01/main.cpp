@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:02 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/29 11:08:59 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/29 13:07:00 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,7 +63,7 @@ void testAddMultipleNumbers()
 	for (int i = 0; i < 30000; i++)
 		vector2.push_back(i);
 	big_span.addNumber(vector2.begin(), vector2.end());
-	// spBig.printSpan();
+	// big_span.printSpan();
 	std::cout << "shortest span = " << big_span.shortestSpan() << std::endl;
 	std::cout << "longest span = " << big_span.longestSpan() << std::endl;
 }

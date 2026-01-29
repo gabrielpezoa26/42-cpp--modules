@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:08 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/27 23:17:11 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/29 13:05:37 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -81,7 +81,7 @@ void Span::printSpan()
 {
 	logColor("printing span info: ", YELLOW);
 	std::cout << "size = " << this->size << std::endl;
-	std::cout << "span content: " << std::endl;
+	std::cout << "span content: ";
 	for (size_t i = 0; i < numbers.size(); i++)
 		std::cout << numbers[i] << " ";
 	std::cout << std::endl;
