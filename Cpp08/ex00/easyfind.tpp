@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/22 10:11:13 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/23 16:40:30 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/29 10:53:59 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ typename T::iterator easyfind(T &a, int to_find)
 
 const char *notMatchException::what() const throw()
 {
-	return (" ========== Exception caught: did not find any match ========== ");
+	return ("Exception caught: did not find any match");
 }
 
 

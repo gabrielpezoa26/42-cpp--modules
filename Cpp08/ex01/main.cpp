@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/24 12:22:02 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/27 23:33:09 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/29 11:08:59 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ int main()
 /* ---------- tests ---------- */
 void testSubjectExamples()
 {
-	logColor(" ========== SUBJECT TESTS ========== ", BLUE);
+	logColor(" ========== TEST SUBJECT ========== ", BLUE);
 	Span sp = Span(5);
 	sp.addNumber(6);
 	sp.addNumber(3);
@@ -45,11 +45,11 @@ void testSubjectExamples()
 
 void testAddMultipleNumbers()
 {
-	logColor(" ========== MULTIPLE NUMBERS TESTS ========== ", BLUE);
+	logColor(" ========== TEST MULTIPLE NUMBERS ========== ", BLUE);
 	log("testing with small span");
 	Span small_span(50);
 	std::vector<int> vector1;
-	for (int i = 7; i <= 50; i++)
+	for (int i = 1; i <= 50; i++)
 		vector1.push_back(i);
 
 	small_span.addNumber(vector1.begin(), vector1.end());
@@ -70,7 +70,7 @@ void testAddMultipleNumbers()
 
 void testExceptions()
 {
-	logColor(" ========== EXCEPTIONS TESTS ========== ", BLUE);
+	logColor(" ========== TEST EXCEPTIONS ========== ", BLUE);
 	log("trying to add a number to a full span ");
 	try
 	{

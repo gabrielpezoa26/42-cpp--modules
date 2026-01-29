@@ -6,7 +6,7 @@
 /*   By: gcesar-n <gcesar-n@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 18:48:10 by gcesar-n          #+#    #+#             */
-/*   Updated: 2026/01/27 17:22:42 by gcesar-n         ###   ########.fr       */
+/*   Updated: 2026/01/29 11:00:43 by gcesar-n         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,7 +63,7 @@ void testIterator()
 	mstack.push(20);
 	mstack.push(30);
 
-	std::cout << "original stack traversal:" << std::endl;
+	std::cout << "original stack traversal:" ;
 	MutantStack<int>::iterator current_pos = mstack.begin();
 	MutantStack<int>::iterator end_pos = mstack.end();
 	while (current_pos != end_pos)
@@ -85,6 +85,7 @@ void testConstIterator()
 	mstack.push(50);
 	mstack.push(60);
 	mstack.push(70);
+	mstack.push(90);
 
 	const MutantStack<int>& cmstack = mstack;
 
@@ -95,7 +96,6 @@ void testConstIterator()
 	while (current_pos != end_pos)
 	{
 		std::cout << *current_pos << " ";
-		// *current_pos = 99; //should give a compile error
 		++current_pos;
 	}
 	std::cout << std::endl;
