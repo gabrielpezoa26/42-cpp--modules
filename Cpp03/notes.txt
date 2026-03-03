@@ -1,0 +1,4 @@
+13/11/25
+
+ex03:
+	-> trocar valores de teste p facilitar eval
