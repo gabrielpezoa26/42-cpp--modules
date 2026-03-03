@@ -1,0 +1,8 @@
+.vscode/
+*.o
+me.txt
+
+#binaries
+templates
+iter
+arrays
