@@ -1,0 +1,14 @@
+.vscode/
+a.out
+
+*.o
+*.replace
+
+# binaries
+brainz
+zombieFactory
+this_is_brain
+combat
+not_sed
+Harl
+harlFilter
