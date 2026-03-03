@@ -1,0 +1,7 @@
+*.o
+.vscode/
+
+#binaries
+btc
+RPN
+PmergeMe
