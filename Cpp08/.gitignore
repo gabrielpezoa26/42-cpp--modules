@@ -1,0 +1,9 @@
+*.o
+.vscode/
+me.txt
+
+
+#binaries
+easyfind
+span
+mutantStack
