@@ -1,0 +1,10 @@
+.vscode/
+*.o
+house_shrubbery
+
+
+#binaries
+Bureaucrat
+Form
+MoreForms
+Intern
